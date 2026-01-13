@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Starter Project Example</title>
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Item Manager</h1>
+      <p>A simple demo application</p>
+    </header>
+
+    <main>
+      <!-- Input Form -->
+      <form id="item-form" class="form-group">
+        <input 
+          type="text" 
+          id="item-input" 
+          placeholder="Enter an item..."
+          autocomplete="off"
+        >
+        <button type="submit">Add</button>
+      </form>
+
+      <!-- Item List -->
+      <ul id="item-list" class="item-list"></ul>
+    </main>
+
+    <footer>
+      <span id="item-count">0 items</span>
+    </footer>
+  </div>
+
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
